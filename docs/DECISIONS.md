@@ -49,7 +49,7 @@
 
 ## ADR-003 — `skills-lock.json` no se versiona en este repositorio
 
-- **Estado:** ✅ aceptada (2026-08-26, por el propietario)
+- **Estado:** ✅ aceptada (2026-08-26, por el propietario) — **revisada por ADR-006**
 - **Fecha:** 2026-08-26
 - **Decisión:** Mantener `skills-lock.json` en el `.gitignore` (`:37`), incumpliendo la
   regla de capa 1 que pide versionarlo, y **declarar la excepción por escrito** en la
@@ -111,7 +111,7 @@
 
 ## ADR-006 — ADR-003 se revisa: la excepción del lock ya no hace falta
 
-- **Estado:** 🔶 propuesta (2026-12-06)
+- **Estado:** ✅ aceptada (2026-12-06, por el propietario)
 - **Fecha:** 2026-12-06
 - **Decisión:** Retirar la excepción por `skills-lock.json` de «Excepciones
   declaradas» en `AGENTS.md`. El fichero sigue en el `.gitignore`.
