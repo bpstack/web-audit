@@ -213,6 +213,10 @@ verificar. Si tras un cambio `verify` sigue verde, no lo has roto tú.
 
 ## The environment
 
+**Only in a repo with Node code**: a `package.json` at the root or in a
+subproject. Without one this section does not apply, and needs no declared
+exception.
+
 9. **An agent session has no Node auto-switch.** The hook lives in the shell
    profile and a non-interactive session never loads it: the session runs on
    whatever Node it **inherited when it was launched**, and `cd` into another
@@ -228,8 +232,8 @@ verificar. Si tras un cambio `verify` sigue verde, no lo has roto tú.
 
 10. **pnpm, never npm.**
 
-_`npm install` leaves a `package-lock.json` next to `pnpm-lock.yaml`, and two
-installers disagree in silence._
+    _`npm install` leaves a `package-lock.json` next to `pnpm-lock.yaml`, and
+    two installers disagree in silence._
 
 11. **pnpm settings live in `pnpm-workspace.yaml`**; `.npmrc` carries registry
     and authentication only — from pnpm 11 anything else there is ignored, and
@@ -257,14 +261,11 @@ installers disagree in silence._
 
 ## Knowledge that is not in this file
 
-16. **Skills are per project.** `npx autoskills` installs them into
-    `<repo>/.claude/skills/`, which is **git-ignored and rebuilt** like
-    `node_modules`; **`skills-lock.json` is committed** — it carries each
-    skill's source and hash, and it is what makes three machines rebuild the
-    same set. **The developer runs `autoskills`, not the agent** — `npx`
-    downloads a package, and installing is not the agent's call.
-
-_Global skills in `~/.claude/skills/` are the machine's, not the project's._
+16. **Skills come from `npx autoskills`, run by the developer** in the project —
+    when the harness is set up, and on each machine. Not by the agent: `npx`
+    downloads a package, and `autoskills` needs Node ≥ 22.6. **`.claude/` and
+    `.agents/` stay git-ignored**: agents and commands are global here, so they
+    hold only generated skills and personal files.
 
 17. **Official docs and MCPs are consulted and never silenced**, at the
     **installed** version — from the lockfile, not the `^` range. **Context7 is
