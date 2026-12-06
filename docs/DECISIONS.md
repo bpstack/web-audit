@@ -109,6 +109,18 @@
   sabe cuándo dejar de citar ADR-001 como vigente y proponer una reevaluación.
 - **Revise:** ADR-001 (✅ aceptada, 2026-08-26).
 
+## ADR-006 — ADR-003 se revisa: la excepción del lock ya no hace falta
+
+- **Estado:** 🔶 propuesta (2026-12-06)
+- **Fecha:** 2026-12-06
+- **Decisión:** Retirar la excepción por `skills-lock.json` de «Excepciones
+  declaradas» en `AGENTS.md`. El fichero sigue en el `.gitignore`.
+- **Motivo:** La regla 16 de capa 1 ya no pide versionar `skills-lock.json`: pide
+  que las skills salgan de `npx autoskills`, ejecutado por el desarrollador. Sin
+  la regla incumplida no hay nada que excepcionar, y el motivo de ADR-003 (repo
+  público, utillaje de agente fuera) sigue siendo cierto.
+- **Revise:** ADR-003 (✅ aceptada, 2026-08-26).
+
 <!-- reglas:inicio · plantilla DECISIONS v1 · generado desde `setup` · no editar
 
   🔴 NACE COMO `🔶 propuesta`. Solo el propietario lo pasa a `✅ aceptada`.

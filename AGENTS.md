@@ -281,26 +281,6 @@ exception.
 
 <!-- layer1:end -->
 
-<!-- reparaciones:inicio · medido en el repo `setup` · no editar a mano:
-
-     lo de dentro lo reescribe el comando de propagación desde
-     `findings/pending-repairs.md`. Lo que se edite aquí se pierde al siguiente
-     pase; lo que se repara se repara en este repo, y la línea desaparece sola.
--->
-
-> 🔴 **Este repo tiene una reparación pendiente**, medidas el 2026-08-26 desde `setup` y
-> traídas aquí por el comando de propagación, porque un proyecto no recuerda
-> su propio defecto: su agente lee este fichero, no el registro de `setup`.
->
-> - `skills-lock.json` gitignorado _(§4, medido el 2026-08-26)_
->
-> **El detalle y el porqué de cada una** están en `findings/pending-repairs.md`
-> del repo `setup`, en la ficha que cada línea cita. **Nada de esto se arregla
-> desde aquí automáticamente** (ADR-115): se repara a mano, en este repo, con
-> el contexto que el comando no tiene.
-
-<!-- reparaciones:fin -->
-
 Sitio de documentación técnica que publica **una** auditoría web completa —rendimiento, seguridad,
 accesibilidad y SEO— sobre una empresa real anonimizada, con el contenido tras un control de acceso
 por token.
@@ -372,14 +352,6 @@ toca nunca.
 
 ### Excepciones declaradas
 
-- 🔴 **`skills-lock.json` no se versiona aquí.** Incumple la regla de capa 1 que dice
-  «**`skills-lock.json` se versiona**; `.claude/` y `.agents/` se gitignoran y se reconstruyen con
-  `npx autoskills`, como `node_modules`» —citada por su texto y no por su número, porque los números
-  se renumeran—. Motivo: este repositorio es **público** y su `.gitignore` fija «AI / agent tooling
-  — nunca al repo público» (`.gitignore:27`). **Sin fecha de caducidad**: mientras el repo sea
-  público, la excepción se mantiene. Razonada en `docs/DECISIONS.md`, ADR-003.
-  ⚠️ **Esta excepción hay que mantenerla a mano.** El generador del arnés solo comprueba los tres
-  ficheros que él escribe, y `skills-lock.json` no es uno: nada la detecta si desaparece de aquí.
 - **No hay CI todavía**, así que la regla «hecho significa verificado por CI» aún no se cumple en
   este repo. Es deuda con fecha: se cierra copiando el molde, que ya tiene qué invocar
   (`pnpm run verify`, verde desde el 2026-08-26).
