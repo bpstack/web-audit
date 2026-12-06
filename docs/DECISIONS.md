@@ -121,7 +121,8 @@
   público, utillaje de agente fuera) sigue siendo cierto.
 - **Revise:** ADR-003 (✅ aceptada, 2026-08-26).
 
-<!-- reglas:inicio · plantilla DECISIONS v1 · generado desde `setup` · no editar
+<!-- Guidance for this file, from the harness template. Nothing rewrites it:
+     edit it freely, or delete it once the habit is yours.
 
   🔴 NACE COMO `🔶 propuesta`. Solo el propietario lo pasa a `✅ aceptada`.
   Escribir «decidido» sobre una conclusión propia es el fallo concreto que
@@ -162,4 +163,4 @@
   que crecer no cuesta contexto. Lo que sí importa es que cada entrada sea
   autocontenida: quien la lea dentro de un año no tendrá el hilo delante.
 
-  reglas:fin -->
+  -->

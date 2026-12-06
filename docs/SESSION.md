@@ -53,7 +53,8 @@ Tres trampas medidas en este repo, con el síntoma por delante:
   expone — `ts(2307)`. Por eso el plugin de rehype en `astro.config.mjs` va
   anotado con `any` y no con `import('hast').Root`.
 
-<!-- reglas:inicio · plantilla SESSION v1 · generado desde `setup` · no editar
+<!-- Guidance for this file, from the harness template. Nothing rewrites it:
+     edit it freely, or delete it once the habit is yours.
 
   CUÁNDO: al cerrar una tarea, no al cerrar la sesión. Al final ya no queda
   contexto para escribirlo bien.
@@ -74,4 +75,4 @@ Tres trampas medidas en este repo, con el síntoma por delante:
   LAS CORRECCIONES SE MARCAN, NO SE BORRAN: ⚠️ o tachado, diciendo qué se creyó
   cierto. Saber que algo se dio por bueno es parte del valor.
 
-  reglas:fin -->
+  -->
